@@ -29,7 +29,7 @@ function App() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    document.title = "Omotayo Explorer";
+    document.title = "R-ether Explorer";
     async function getBlockData() {
       try {
         const latestBlockNumber = await alchemy.core.getBlockNumber();
@@ -85,7 +85,7 @@ function App() {
   return (
     <div className="App">
       <header>
-        <h1>Omotayo Explorer</h1>
+        <h1>R-ether Explorer</h1>
         <p className="subtitle">Real-time Ethereum Mainnet Analytics</p>
       </header>
 
